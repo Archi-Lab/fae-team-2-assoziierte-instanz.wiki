@@ -1,0 +1,1 @@
+Auf dieser Wiki-Seite wird die REST-API für den Microservice Bezugsperson dokumentiert. 
