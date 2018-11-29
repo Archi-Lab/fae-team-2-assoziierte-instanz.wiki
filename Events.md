@@ -1,4 +1,4 @@
-Events für die Dementiell veränderte Person:
+Events für die assoziierte Instanz:
 
 |        | Subscriber                             | Publisher                                      |
 |--------|----------------------------------------|---------------------------------------------|
