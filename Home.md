@@ -1,12 +1,5 @@
-# Bezugsperson
+## Willkommen im Wiki für den Microservice _assoziierte Instanz_.
 
-## 0. Iteration
-Initiale Projekterstellung des Aggregats der "Bezugsperson"
+Hier werden microservice-spezifische Dokumente wie API-Dokumentationen oder Event-Spezifizierungen festgehalten.
 
-
-### Building Blocks in Klassen umgesetzt:
-* Bezugsperson - @Entity
-* DementiellVeraendertePerson - @Entitity
-
-### Unit Tests
-..für ausgewählte CRUD Operationen
+Projekt-, team- oder subdomänenübergreifende Dokumente befinden sich stattdessen im [Hauptwiki von Team 2](https://github.com/Archi-Lab/fae-team-2/wiki).
