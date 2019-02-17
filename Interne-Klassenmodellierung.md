@@ -2,13 +2,13 @@
 
 ### Building Blocks in Klassen umgesetzt:
 * Assozierte Instanz - @Entity
- * Email - @Embeddable (used as @Embedded)
- * Passwort - @Embeddable (used as @Embedded)
- * Rolle - @Embeddable (used as @Embedded)
- * Telefonnummer - @Embeddable (used as @Embedded)
- * Username - @Embeddable (used as @Embedded)
- * Nachname - @Embeddable (used as @Embedded)
- * Vorname - @Embeddable (used as @Embedded)
+  * Email - @Embeddable (used as @Embedded)
+  * Passwort - @Embeddable (used as @Embedded)
+  * Rolle - @Embeddable (used as @Embedded)
+  * Telefonnummer - @Embeddable (used as @Embedded)
+  * Username - @Embeddable (used as @Embedded)
+  * Nachname - @Embeddable (used as @Embedded)
+  * Vorname - @Embeddable (used as @Embedded)
 * Dementiell Veränderte Person - @Entity
- * Nachname - @Embeddable (used as @Embedded)
- * Vorname - @Embeddable (used as @Embedded)
+  * Nachname - @Embeddable (used as @Embedded)
+  * Vorname - @Embeddable (used as @Embedded)
