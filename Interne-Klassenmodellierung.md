@@ -1,4 +1,4 @@
-![Klassenmodell](https://github.com/Archi-Lab/fae-team-2-assozierte-instanz/wiki/resources/asimodel.png)
+![Klassenmodell](https://github.com/Archi-Lab/fae-team-2-assoziierte-instanz/wiki/resources/asimodel.png)
 
 ### Building Blocks in Klassen umgesetzt:
 * Assozierte Instanz - @Entity
