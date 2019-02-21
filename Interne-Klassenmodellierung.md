@@ -9,6 +9,7 @@
   * Username - @Embeddable (used as @Embedded)
   * Nachname - @Embeddable (used as @Embedded)
   * Vorname - @Embeddable (used as @Embedded)
+  * List Dvps (@ManyToMany)
 * Dementiell Veränderte Person - @Entity
   * Nachname - @Embeddable (used as @Embedded)
   * Vorname - @Embeddable (used as @Embedded)
