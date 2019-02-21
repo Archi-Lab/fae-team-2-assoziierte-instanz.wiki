@@ -1,4 +1,4 @@
-## Assoziierte Instanz
+## Assoziierte Instanz REST API v02
 
 [Änderungsentscheidungen im Decisionlog](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log#01022019)
 
